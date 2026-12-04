@@ -1,4 +1,0 @@
-Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Common Name	Species Code	Confidence	Begin Path	File Offset (s)
-1	Spectrogram 1	1	57.0	60.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1971	Z:\wbs-aru-2024-2025\KODAI-ARU\KD_2024_11_NOV\SM4-03\SM4-03_20241105_084500.wav	57.0
-2	Spectrogram 1	1	78.0	81.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.3972	Z:\wbs-aru-2024-2025\KODAI-ARU\KD_2024_11_NOV\SM4-03\SM4-03_20241105_084500.wav	78.0
-3	Spectrogram 1	1	126.0	129.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1875	Z:\wbs-aru-2024-2025\KODAI-ARU\KD_2024_11_NOV\SM4-03\SM4-03_20241105_084500.wav	126.0
