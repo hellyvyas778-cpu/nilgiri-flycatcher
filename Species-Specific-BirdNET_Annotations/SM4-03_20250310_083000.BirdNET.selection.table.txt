@@ -1,0 +1,20 @@
+Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Common Name	Species Code	Confidence	Begin Path	File Offset (s)
+1	Spectrogram 1	1	24.0	27.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.7637	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	24.0
+2	Spectrogram 1	1	39.0	42.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.7330	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	39.0
+3	Spectrogram 1	1	57.0	60.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9779	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	57.0
+4	Spectrogram 1	1	60.0	63.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1253	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	60.0
+5	Spectrogram 1	1	75.0	78.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.2853	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	75.0
+6	Spectrogram 1	1	138.0	141.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.2153	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	138.0
+7	Spectrogram 1	1	174.0	177.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1075	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	174.0
+8	Spectrogram 1	1	180.0	183.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1123	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	180.0
+9	Spectrogram 1	1	189.0	192.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.4531	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	189.0
+10	Spectrogram 1	1	201.0	204.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.2707	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	201.0
+11	Spectrogram 1	1	204.0	207.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1174	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	204.0
+12	Spectrogram 1	1	213.0	216.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1135	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	213.0
+13	Spectrogram 1	1	246.0	249.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1551	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	246.0
+14	Spectrogram 1	1	255.0	258.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9588	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	255.0
+15	Spectrogram 1	1	261.0	264.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.2222	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	261.0
+16	Spectrogram 1	1	264.0	267.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.3610	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	264.0
+17	Spectrogram 1	1	270.0	273.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.8497	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	270.0
+18	Spectrogram 1	1	276.0	279.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.8350	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	276.0
+19	Spectrogram 1	1	282.0	285.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.7925	I:\Data\Clavarack-2025-March\SM4-03\SM4-03_20250310_083000.wav	282.0
