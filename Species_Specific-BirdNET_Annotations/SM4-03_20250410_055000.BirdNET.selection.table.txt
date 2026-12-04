@@ -1,2 +1,0 @@
-Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Common Name	Species Code	Confidence	Begin Path	File Offset (s)
-1	Spectrogram 1	1	0	3	2000	4500	nocall	nocall	1.0	I:\Data\Clavarack-2025-April\SM4-03-APR\SM4-03_20250410_055000.wav	0
