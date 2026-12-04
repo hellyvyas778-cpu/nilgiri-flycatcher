@@ -1,0 +1,7 @@
+Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Common Name	Species Code	Confidence	Begin Path	File Offset (s)
+1	Spectrogram 1	1	45.0	48.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1437	I:\Data\Clavarack-2025-May\SM4-03_20250505_132000.wav	45.0
+2	Spectrogram 1	1	57.0	60.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.5117	I:\Data\Clavarack-2025-May\SM4-03_20250505_132000.wav	57.0
+3	Spectrogram 1	1	87.0	90.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.4242	I:\Data\Clavarack-2025-May\SM4-03_20250505_132000.wav	87.0
+4	Spectrogram 1	1	204.0	207.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.8813	I:\Data\Clavarack-2025-May\SM4-03_20250505_132000.wav	204.0
+5	Spectrogram 1	1	222.0	225.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1064	I:\Data\Clavarack-2025-May\SM4-03_20250505_132000.wav	222.0
+6	Spectrogram 1	1	297.0	300.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1916	I:\Data\Clavarack-2025-May\SM4-03_20250505_132000.wav	297.0
