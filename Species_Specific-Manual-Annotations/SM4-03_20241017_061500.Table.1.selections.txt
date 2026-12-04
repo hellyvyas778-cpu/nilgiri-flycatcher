@@ -1,2 +1,0 @@
-Selection	View	Channel	Begin File	Begin Path	Begin Time (s)	End Time (s)	Delta Time (s)	Low Freq (Hz)	High Freq (Hz)	Delta Freq (Hz)	Peak Freq (Hz)	Center Freq (Hz)	BW 50% (Hz)	BW 90% (Hz)	Freq 5% (Hz)	Freq 25% (Hz)	Freq 75% (Hz)	Freq 95% (Hz)	Species Code
-1	Spectrogram 1	1	SM4-03_20241017_061500.wav	G:\NF_Activity_pattern\Segments_default_summer-winter\Winter\Winter-2024\10-October-2024\Audio_directory\SM4-03\SM4-03_20241017_061500.wav	88.936310755	92.497133948	3.5608	2173.686	3366.762	1193.076	3312.500	2937.500	562.500	1062.500	2250.000	2625.000	3187.500	3312.500	nilfly2
