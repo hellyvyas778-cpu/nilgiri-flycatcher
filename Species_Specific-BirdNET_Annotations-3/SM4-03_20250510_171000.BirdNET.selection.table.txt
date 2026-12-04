@@ -1,0 +1,16 @@
+Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Common Name	Species Code	Confidence	Begin Path	File Offset (s)
+1	Spectrogram 1	1	21.0	24.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9852	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	21.0
+2	Spectrogram 1	1	24.0	27.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.4019	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	24.0
+3	Spectrogram 1	1	36.0	39.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.4716	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	36.0
+4	Spectrogram 1	1	39.0	42.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9954	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	39.0
+5	Spectrogram 1	1	42.0	45.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9994	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	42.0
+6	Spectrogram 1	1	45.0	48.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.7739	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	45.0
+7	Spectrogram 1	1	63.0	66.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1229	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	63.0
+8	Spectrogram 1	1	84.0	87.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.5550	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	84.0
+9	Spectrogram 1	1	87.0	90.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.5799	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	87.0
+10	Spectrogram 1	1	120.0	123.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9212	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	120.0
+11	Spectrogram 1	1	123.0	126.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9902	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	123.0
+12	Spectrogram 1	1	132.0	135.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.1042	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	132.0
+13	Spectrogram 1	1	156.0	159.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.4194	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	156.0
+14	Spectrogram 1	1	177.0	180.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.9891	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	177.0
+15	Spectrogram 1	1	180.0	183.0	2000	4500	Nilgiri Flycatcher	nilfly2	0.8335	I:\Data\Clavarack-2025-May\SM4-03_20250510_171000.wav	180.0
